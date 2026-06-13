@@ -1,0 +1,15 @@
+# Frontend
+iot-platform-frontend-main/node_modules/
+iot-platform-frontend-main/dist/
+
+# Backend
+iot-platform-backend-main/node_modules/
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Environment
+.env

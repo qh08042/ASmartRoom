@@ -1,0 +1,12 @@
+node_modules/
+.env
+dist/
+*.log
+*.out.log
+*.err.log
+tmp_*.txt
+
+.DS_Store
+.idea
+.vscode
+.trae
